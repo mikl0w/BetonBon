@@ -5,6 +5,7 @@ BetonBon is an intuitive and mobile-friendly time and material registration appl
 The primary goal of the application is to eliminate the administrative burden of manual data entry by allowing craftsmen to easily register their working hours and used materials on-site. 
 It features a seamless REST API integration with the accounting software e-conomic, ensuring that all tracked time and materials are automatically synchronized for billing and project management.
 
+> ⚠️ **Portfolio Note:** This repository is an imported version of the original group project, showcased here as part of my personal professional portfolio.
 
 
 ## ✨ Key Features
